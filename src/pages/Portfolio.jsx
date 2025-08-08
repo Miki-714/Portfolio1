@@ -341,7 +341,7 @@ const Portfolio = () => {
         .rotate-y-180 {
           transform: rotateY(180deg);
         }
-        .hover\:rotate-y-180:hover {
+        .hover:rotate-y-180:hover {
           transform: rotateY(180deg);
         }
         @keyframes rotation_481 {

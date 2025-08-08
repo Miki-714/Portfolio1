@@ -34,7 +34,7 @@ const Contact = () => {
           </h1>
           <div className="from-primary mx-auto mt-4 h-1 w-24 bg-gradient-to-r to-yellow-300"></div>
           <p className="mt-4 text-xl text-gray-400">
-            Let's discuss your project or just say hello
+            Let&#39;s discuss your project or just say hello
           </p>
         </motion.div>
 
@@ -51,8 +51,8 @@ const Contact = () => {
             </h2>
             <p className="mb-8 text-lg leading-relaxed text-gray-400">
               Have a project in mind or want to discuss potential opportunities?
-              Feel free to reach out - I'm always open to new collaborations and
-              conversations about web development.
+              Feel free to reach out - I&#39;m always open to new collaborations
+              and conversations about web development.
             </p>
 
             <div className="space-y-6">
@@ -203,7 +203,7 @@ const Contact = () => {
                     rel="noopener noreferrer"
                     className="text-primary mt-1 inline-block text-sm transition-colors hover:text-yellow-300"
                   >
-                    Let's connect
+                    Let&#39;s connect
                   </a>
                 </div>
               </motion.div>
@@ -220,7 +220,7 @@ const Contact = () => {
             <h2 className="mb-6 text-3xl font-semibold text-white">
               Send Me a <span className="text-primary">Message</span>
             </h2>
-            <form className="space-y-6" netlify>
+            <form className="space-y-6">
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={inView ? { opacity: 1 } : {}}

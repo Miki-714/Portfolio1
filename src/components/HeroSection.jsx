@@ -79,7 +79,7 @@ const HeroSection = ({ menuOpen }) => {
                   whileHover={{ x: 5 }}
                   className="mb-3 text-lg font-medium tracking-widest text-gray-200 md:text-xl"
                 >
-                  HI, I'M MIKIAS!
+                  HI, I&#39;M MIKIAS!
                 </motion.h2>
 
                 <motion.h1
@@ -96,11 +96,11 @@ const HeroSection = ({ menuOpen }) => {
                   whileHover={{ x: 5 }}
                   className="mb-7 text-base leading-relaxed text-gray-300 md:mb-9 md:text-lg"
                 >
-                  I'm a passionate full-stack developer with a mission to create
-                  robust and scalable web applications. With expertise in both
-                  frontend and backend technologies, I specialize in building
-                  complete digital solutions that deliver exceptional user
-                  experiences.
+                  I&#39;m a passionate full-stack developer with a mission to
+                  create robust and scalable web applications. With expertise in
+                  both frontend and backend technologies, I specialize in
+                  building complete digital solutions that deliver exceptional
+                  user experiences.
                 </motion.p>
 
                 <div className="flex flex-col gap-4 sm:flex-row">

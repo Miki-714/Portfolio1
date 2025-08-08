@@ -167,7 +167,7 @@ const About = () => {
                 whileHover={{ x: 5 }}
                 className="text-xl leading-relaxed text-gray-300"
               >
-                I'm Mikiyas Dereje, a Full Stack Developer specializing in
+                I&#39;m Mikiyas Dereje, a Full Stack Developer specializing in
                 building modern web applications using React for dynamic
                 frontends and Django for powerful backends. I enjoy crafting
                 seamless user experiences backed by scalable, secure, and

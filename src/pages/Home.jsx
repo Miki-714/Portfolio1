@@ -174,8 +174,8 @@ const Home = () => {
           </h2>
           <div className="mx-auto mb-8 h-1 w-24 bg-gradient-to-r from-yellow-400 to-yellow-300"></div>
           <p className="mx-auto mb-12 max-w-2xl text-xl text-gray-400">
-            Whether you have a project in mind or just want to connect, I'd love
-            to hear from you.
+            Whether you have a project in mind or just want to connect, I&#39;d
+            love to hear from you.
           </p>
           <h3 className="mb-6">Contact Me +251968187979 </h3>
           <div className="flex justify-center">
