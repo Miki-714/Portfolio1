@@ -243,8 +243,7 @@ const Home = () => {
           </motion.div>
         )}
       </AnimatePresence>
-
-      {/* Card styles */}
+      {/* eslint-disable-next-line react/no-unknown-property */}
       <style jsx>{`
         .card {
           --background: linear-gradient(to right, #f6d365 0%, #fda085 100%);

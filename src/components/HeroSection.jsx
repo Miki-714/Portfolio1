@@ -186,7 +186,7 @@ const HeroSection = ({ menuOpen }) => {
           </div>
         </motion.div>
       </div>
-
+      {/* eslint-disable-next-line react/no-unknown-property */}
       <style jsx>{`
         /* Hexagon Frame Styles */
         .hex-frame {

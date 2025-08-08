@@ -329,7 +329,7 @@ const Portfolio = () => {
           </motion.div>
         )}
       </AnimatePresence>
-
+      {/* eslint-disable-next-line react/no-unknown-property */}
       <style jsx>{`
         .transform-style-preserve-3d {
           transform-style: preserve-3d;
